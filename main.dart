@@ -1,7 +1,12 @@
-void main() {
-  for (int i = 1; i <= 20; i++) {
-    if (i % 2 == 0) {
-      print(i);
-    }
+int karsilastir(int a, int b) {
+  if (a > b) {
+    return a;
+  } else {
+    return b;
   }
+}
+
+void main() {
+  int sonuc = karsilastir(5, 3);
+  print(sonuc);
 }
