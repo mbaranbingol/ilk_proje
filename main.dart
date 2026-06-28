@@ -1,12 +1,11 @@
-int karsilastir(int a, int b) {
-  if (a > b) {
-    return a;
-  } else {
-    return b;
-  }
-}
-
 void main() {
-  int sonuc = karsilastir(5, 3);
-  print(sonuc);
+  Map<String, int> yaslar = {
+    "Goku": 30,
+    "Vegeta": 32,
+    "Broly": 28,
+  };
+
+  yaslar.forEach((isim, yas) {
+    print("$isim: $yas yasinda");
+  });
 }
